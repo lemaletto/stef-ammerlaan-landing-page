@@ -30,6 +30,14 @@ export const navbarLinks: LinkType[] = [
             name: 'Maison 0013',
             link: '/projects/0013',
           },
+          {
+            name: 'Maison 0012',
+            link: '/projects/0012',
+          },
+          {
+            name: 'Maison 0013',
+            link: '/projects/0013',
+          },
         ],
       },
       {
@@ -46,8 +54,21 @@ export const navbarLinks: LinkType[] = [
 
       {
         name: 'ERP',
-        link: '/projects/erp',
-        isLink: true,
+        isLink: false,
+        items: [
+          {
+            name :'ERP 0017',
+            link: '/projects/0017'
+          },
+          {
+            name :'ERP 0026',
+            link: '/projects/0026'
+          },
+          {
+            name :'ERP 0040',
+            link: '/projects/0040'
+          }
+        ]
       },
     ],
   },
@@ -85,8 +106,8 @@ export const projects: ProjectModel[] = [
   },
 ];
 
-export const SingleHouseOne = `/assets/images/Single-House-1.png`;
-export const SingleHouseTwo = `/assets/images/Single-House-2.png`;
+export const SingleHouseOne = `/assets/images/Single-House-1.png`; /*à supprimer ?*/
+export const SingleHouseTwo = `/assets/images/Single-House-2.png`; /*à supprimer ?*/
 
 export const houses: HouseModel[] = [
   {
@@ -95,23 +116,25 @@ export const houses: HouseModel[] = [
     date: new Date('2022') as any,
     status: 'underConstruction',
     missionCompleted: true,
-    picture: SingleHouseOne,
+    picture: "/assets/images/0001_Stuck/Maison Rochefort-10.webp",
     alt: 'Vue maison 0001',
     description: [
-      {
-        lan: 'fr',
-        content: `Située à Rochefort-du-Gard (30), la Maison 0001 se recroqueville en limite Nord contre le Mistral et s’ouvre sur le jardin coté Sud tout en maîtrisant les apports caloriques solaires.
-
-        L’ouverture en double hauteur du volume central est abritée du soleil l’été et est exposée l’hiver, suivant l’angle et l’azimut du soleil au cours de l’année.
-        
-        La rétention des eaux de pluies est traitée partiellement en toiture afin d’absorber en partie les pluies cévennoles, 
-         
-        L’architecture méditerranéenne est revisitée.`,
-      },
       
     ],
-    concepts: [],
+    concepts: [
+      "/assets/images/0001_Stuck/Maison Rochefort-10.webp",
+      "/assets/images/0001_Stuck/Maison Rochefort-1.webp",
+      "/assets/images/0001_Stuck/Maison Rochefort-2.webp",
+      "/assets/images/0001_Stuck/Maison Rochefort-3.webp",
+      "/assets/images/0001_Stuck/Maison Rochefort-4.webp",
+      "/assets/images/0001_Stuck/Maison Rochefort-5.webp",
+      "/assets/images/0001_Stuck/Maison Rochefort-6.webp",
+      "/assets/images/0001_Stuck/Maison Rochefort-7.webp",
+      "/assets/images/0001_Stuck/Maison Rochefort-8.webp",
+      "/assets/images/0001_Stuck/Maison Rochefort-9.webp",
+    ],
   },
+   
   {
     id: '0012',
     category: 'Maisons individuelles',

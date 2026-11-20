@@ -15,6 +15,7 @@ type NavbarLayoutType = {
 export default function NavbarLayout({ children }: NavbarLayoutType) {
   const { loading } = useApp();
 
+  /*Remplacer "CompassNav" par "Navbar" pour revenir à l'ancienne Navbar*/
   return (
     <>
       {loading ? (
@@ -22,7 +23,7 @@ export default function NavbarLayout({ children }: NavbarLayoutType) {
       ) : (
         <>
         <CustomCursor />
-          <Navbar />
+          <Navbar /> 
           <Analytics />
           {children}
           <Footer/>
