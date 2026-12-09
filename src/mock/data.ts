@@ -21,10 +21,7 @@ export const navbarLinks: LinkType[] = [
             name: 'Maison 0001',
             link: '/projects/0001',
           },
-          {
-            name: 'Maison 0002',
-            link: '/projects/0002',
-          },
+         
           {
             name: 'Maison 0012',
             link: '/projects/0012',
@@ -131,19 +128,6 @@ export const houses: HouseModel[] = [
   },
    
   {
-    id: '0002',
-    category: 'Maisons individuelles',
-    date: new Date('2022') as any,
-    status: 'inProgress',
-    missionCompleted: false,
-    picture: SingleHouseTwo,
-    alt: 'Vue maison 0002',
-    description: [
-      
-    ],
-    concepts: [],
-  },
-  {
     id: '0012',
     category: 'Maisons individuelles',
     date: new Date('2022') as any,
@@ -177,21 +161,19 @@ export const houses: HouseModel[] = [
     description: [
       {
         lan: 'fr',
-        content: `à écrire`,
+        
       },
       
     ],
     concepts: [
       "/assets/images/0013_Pittie/0013_Pittie-15.webp",
-      "/assets/images/0013_Pittie/0013_Pittie-16.webp",
       "/assets/images/0013_Pittie/0013_Pittie-17.webp",
       "/assets/images/0013_Pittie/0013_Pittie-18.webp",
       "/assets/images/0013_Pittie/0013_Pittie-19.webp",
+       "/assets/images/0013_Pittie/Maison_Uzes-12.webp",
+      "/assets/images/0013_Pittie/Maison_Uzes-14.webp",
       "/assets/images/0013_Pittie/0013_Pittie-20.webp",
       "/assets/images/0013_Pittie/0013_Pittie-21.webp",
-      "/assets/images/0013_Pittie/0013_Pittie-22.webp",
-      "/assets/images/0013_Pittie/0013_Pittie-23.webp",
-      "/assets/images/0013_Pittie/0013_Pittie-24.webp",
       "/assets/images/0013_Pittie/0013_Pittie-25.webp",
       "/assets/images/0013_Pittie/0013_Pittie-26.webp",
       "/assets/images/0013_Pittie/Maison_Uzes-1.webp",
@@ -200,14 +182,6 @@ export const houses: HouseModel[] = [
       "/assets/images/0013_Pittie/Maison_Uzes-4.webp",
       "/assets/images/0013_Pittie/Maison_Uzes-5.webp",
       "/assets/images/0013_Pittie/Maison_Uzes-6.webp",
-      "/assets/images/0013_Pittie/Maison_Uzes-7.webp",
-      "/assets/images/0013_Pittie/Maison_Uzes-8.webp",
-      "/assets/images/0013_Pittie/Maison_Uzes-9.webp",
-      "/assets/images/0013_Pittie/Maison_Uzes-10.webp",
-      "/assets/images/0013_Pittie/Maison_Uzes-11.webp",
-      "/assets/images/0013_Pittie/Maison_Uzes-12.webp",
-      "/assets/images/0013_Pittie/Maison_Uzes-13.webp",
-      "/assets/images/0013_Pittie/Maison_Uzes-14.webp",
     ],
   },
   {
