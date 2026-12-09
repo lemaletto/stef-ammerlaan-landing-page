@@ -153,6 +153,9 @@ export default function Home() {
           </div>
         </div>
       </AnimatedSection>
+
+      
+      
     </div>
   );
 }
