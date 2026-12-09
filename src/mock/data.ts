@@ -146,7 +146,7 @@ export const houses: HouseModel[] = [
     description: [
       {
         lan: 'fr',
-        
+        content: '',
       },
       
     ],
