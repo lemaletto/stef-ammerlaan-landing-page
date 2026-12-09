@@ -13,6 +13,12 @@ export default function Navbar() {
   const { loading } = useApp();
   const router = useRouter();
   const [isDrawerOpen, setIsDrawerOpen] = useState(false);
+  const [openMobileCategory, setOpenMobileCategory] = useState<string | null>(null);
+
+  const closeDrawer = () => {
+    setIsDrawerOpen(false);
+    setOpenMobileCategory(null);
+  };
 
   return !loading ? (
     <>
@@ -41,7 +47,6 @@ export default function Navbar() {
             {/* Desktop Menu */}
             <ul className="hidden lg:flex items-center justify-center gap-12 md:gap-10">
               {navbarLinks.map((item, index) => {
-                
                 const hasDropdown = item.items && item.items.length > 0;
 
                 return (
@@ -138,7 +143,7 @@ export default function Navbar() {
               exit={{ opacity: 0 }}
               transition={{ duration: 0.3 }}
               className="fixed inset-0 bg-black/50 backdrop-blur-sm z-40 lg:hidden"
-              onClick={() => setIsDrawerOpen(false)}
+              onClick={closeDrawer}
             />
 
             {/* Drawer */}
@@ -157,13 +162,14 @@ export default function Navbar() {
                     src={imgLogo}
                     onClick={() => {
                       router.push('/');
-                      setIsDrawerOpen(false);
+                      closeDrawer();
                     }}
                     className="w-10 h-auto object-contain cursor-pointer"
                     alt="stef ammerlaan official logo"
                   />
                   <button
-                    onClick={() => setIsDrawerOpen(false)}
+                    type="button"
+                    onClick={closeDrawer}
                     className="p-2 hover:bg-gray-100 rounded-lg transition-colors"
                     aria-label="Close menu"
                   >
@@ -185,18 +191,16 @@ export default function Navbar() {
                 <nav className="flex-1 p-6">
                   <ul className="flex flex-col gap-2">
                     {navbarLinks.map((item, index) => {
-                      //  Vérification de la présence de sous-éléments pour le menu mobile
                       const hasDropdown = item.items && item.items.length > 0;
 
                       return (
                         <li key={index}>
                           {hasDropdown ? (
                             <div className="flex flex-col">
-                              {/*  Si le dossier parent a un lien, on le rend cliquable dans le tiroir mobile */}
                               {item.link ? (
                                 <Link
                                   href={item.link}
-                                  onClick={() => setIsDrawerOpen(false)}
+                                  onClick={closeDrawer}
                                   className="block text-base uppercase font-bold font-serif text-gray-800 
                                     tracking-wider py-4 px-4 rounded-xl
                                     hover:bg-gray-100 hover:text-gray-900
@@ -212,26 +216,72 @@ export default function Navbar() {
                                   {item.name}
                                 </div>
                               )}
+
                               <div className="pl-4 flex flex-col gap-1">
-                                {item.items?.map((subItem, subIndex) => (
-                                  <Link
-                                    key={subIndex}
-                                    href={subItem.link ?? '/'}
-                                    onClick={() => setIsDrawerOpen(false)}
-                                    className="block text-sm font-semibold text-gray-700 
-                                      uppercase tracking-wide py-3 px-4 rounded-lg
-                                      hover:bg-gray-100 hover:text-gray-900
-                                      transition-all duration-300"
-                                  >
-                                    {subItem.name}
-                                  </Link>
-                                ))}
+                                {item.items?.map((subItem, subIndex) => {
+                                  const hasProjects =
+                                    subItem.items && subItem.items.length > 0;
+                                  const isCategoryOpen =
+                                    openMobileCategory === subItem.name;
+
+                                  return hasProjects ? (
+                                    <div key={subIndex} className="flex flex-col">
+                                      <button
+                                        type="button"
+                                        onClick={() =>
+                                          setOpenMobileCategory(
+                                            isCategoryOpen ? null : subItem.name
+                                          )
+                                        }
+                                        className="w-full flex items-center justify-between text-left text-sm font-semibold text-gray-700 
+                                          uppercase tracking-wide py-3 px-4 rounded-lg
+                                          hover:bg-gray-100 hover:text-gray-900
+                                          transition-all duration-300"
+                                      >
+                                        <span>{subItem.name}</span>
+                                        <span className="text-xs">
+                                          {isCategoryOpen ? '−' : '+'}
+                                        </span>
+                                      </button>
+
+                                      {isCategoryOpen && (
+                                        <div className="pl-4 flex flex-col gap-1 mt-1 mb-1">
+                                          {subItem.items?.map((project, projIndex) => (
+                                            <Link
+                                              key={projIndex}
+                                              href={project.link ?? '/'}
+                                              onClick={closeDrawer}
+                                              className="block text-xs font-medium text-gray-600 
+                                                uppercase tracking-wide py-2.5 px-4 rounded-lg
+                                                hover:bg-gray-100 hover:text-gray-900
+                                                transition-all duration-300"
+                                            >
+                                              {project.name}
+                                            </Link>
+                                          ))}
+                                        </div>
+                                      )}
+                                    </div>
+                                  ) : (
+                                    <Link
+                                      key={subIndex}
+                                      href={subItem.link ?? '/'}
+                                      onClick={closeDrawer}
+                                      className="block text-sm font-semibold text-gray-700 
+                                        uppercase tracking-wide py-3 px-4 rounded-lg
+                                        hover:bg-gray-100 hover:text-gray-900
+                                        transition-all duration-300"
+                                    >
+                                      {subItem.name}
+                                    </Link>
+                                  );
+                                })}
                               </div>
                             </div>
                           ) : (
                             <Link
                               href={item.link ?? '/'}
-                              onClick={() => setIsDrawerOpen(false)}
+                              onClick={closeDrawer}
                               className="block text-base uppercase font-bold font-serif text-gray-800 
                                 tracking-wider py-4 px-4 rounded-xl
                                 hover:bg-gray-100 hover:text-gray-900
