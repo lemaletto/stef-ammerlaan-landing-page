@@ -7,12 +7,11 @@ export const navbarLinks: LinkType[] = [
     link: '/agency',
     isLink: true,
   },
-  
   {
     name: 'Projets',
     link: '/projects',
     isLink: false,
-   items: [
+    items: [
       {
         name: 'Maisons individuelles',
         isLink: false,
@@ -20,15 +19,6 @@ export const navbarLinks: LinkType[] = [
           {
             name: 'Maison 0001',
             link: '/projects/0001',
-          },
-         
-          {
-            name: 'Maison 0012',
-            link: '/projects/0012',
-          },
-          {
-            name: 'Maison 0013',
-            link: '/projects/0013',
           },
           {
             name: 'Maison 0012',
@@ -45,30 +35,28 @@ export const navbarLinks: LinkType[] = [
         isLink: false,
         items: [
           {
-            name : 'Bureau 0053',
-            link: '/projects/0053'
-          }
-        ]
+            name: 'Bureau 0053',
+            link: '/projects/0053',
+          },
+        ],
       },
-
-
       {
         name: 'ERP',
         isLink: false,
         items: [
           {
-            name :'ERP 0017',
-            link: '/projects/0017'
+            name: 'ERP 0017',
+            link: '/projects/0017',
           },
           {
-            name :'ERP 0026',
-            link: '/projects/0026'
+            name: 'ERP 0026',
+            link: '/projects/0026',
           },
           {
-            name :'ERP 0040',
-            link: '/projects/0040'
-          }
-        ]
+            name: 'ERP 0040',
+            link: '/projects/0040',
+          },
+        ],
       },
     ],
   },
@@ -118,9 +106,7 @@ export const houses: HouseModel[] = [
     missionCompleted: true,
     picture: "/assets/images/0001_Stuck/Maison Rochefort-10.webp",
     alt: 'Vue maison 0001',
-    description: [
-      
-    ],
+    description: [],
     concepts: [
       "/assets/images/0001_Stuck/Maison Rochefort-10.webp",
       "/assets/images/0001_Stuck/Maison Rochefort-1.webp",
@@ -134,7 +120,6 @@ export const houses: HouseModel[] = [
       "/assets/images/0001_Stuck/Maison Rochefort-9.webp",
     ],
   },
-   
   {
     id: '0012',
     category: 'Maisons individuelles',
@@ -143,8 +128,7 @@ export const houses: HouseModel[] = [
     missionCompleted: true,
     picture: "/assets/images/0012_Harvey/0012_Harvey-1.webp",
     alt: 'Vue maison 0012',
-    description: [   
-    ],
+    description: [],
     concepts: [
       "/assets/images/0012_Harvey/0012_Harvey-1.webp",
       "/assets/images/0012_Harvey/0012_Harvey-2.webp",
@@ -157,8 +141,7 @@ export const houses: HouseModel[] = [
       "/assets/images/0012_Harvey/0012_Harvey-9.webp",
     ],
   },
-
-{
+  {
     id: '0013',
     category: 'Maisons individuelles',
     date: new Date('2022') as any,
@@ -171,14 +154,13 @@ export const houses: HouseModel[] = [
         lan: 'fr',
         content: '',
       },
-      
     ],
     concepts: [
       "/assets/images/0013_Pittie/0013_Pittie-15.webp",
       "/assets/images/0013_Pittie/0013_Pittie-17.webp",
       "/assets/images/0013_Pittie/0013_Pittie-18.webp",
       "/assets/images/0013_Pittie/0013_Pittie-19.webp",
-       "/assets/images/0013_Pittie/Maison_Uzes-12.webp",
+      "/assets/images/0013_Pittie/Maison_Uzes-12.webp",
       "/assets/images/0013_Pittie/Maison_Uzes-14.webp",
       "/assets/images/0013_Pittie/0013_Pittie-20.webp",
       "/assets/images/0013_Pittie/0013_Pittie-21.webp",
@@ -200,8 +182,7 @@ export const houses: HouseModel[] = [
     missionCompleted: true,
     picture: "/assets/images/0017_IACCA/0017_IACCA-8.webp",
     alt: 'Vue erp 0017',
-    description: [   
-    ],
+    description: [],
     concepts: [
       "/assets/images/0017_IACCA/0017_IACCA-8.webp",
       "/assets/images/0017_IACCA/0017_IACCA-1.webp",
@@ -212,7 +193,6 @@ export const houses: HouseModel[] = [
       "/assets/images/0017_IACCA/0017_IACCA-6.webp",
       "/assets/images/0017_IACCA/0017_IACCA-7.webp",
       "/assets/images/0017_IACCA/0017_IACCA-9.webp",
-    
     ],
   },
   {
@@ -223,8 +203,7 @@ export const houses: HouseModel[] = [
     missionCompleted: true,
     picture: "/assets/images/0026_Tony Lainé/Hopital_Beaucaire-2.webp",
     alt: 'Vue erp 0026',
-    description: [   
-    ],
+    description: [],
     concepts: [
       "/assets/images/0026_Tony Lainé/Hopital_Beaucaire-3.webp",
       "/assets/images/0026_Tony Lainé/Hopital_Beaucaire-4.webp",
@@ -233,7 +212,6 @@ export const houses: HouseModel[] = [
       "/assets/images/0026_Tony Lainé/Hopital_Beaucaire-9.webp",
       "/assets/images/0026_Tony Lainé/Hopital_Beaucaire-10.webp",
       "/assets/images/0026_Tony Lainé/Hopital_Beaucaire-11.webp",
-    
     ],
   },
   {
@@ -244,8 +222,7 @@ export const houses: HouseModel[] = [
     missionCompleted: true,
     picture: "/assets/images/0040_Scanner Auriol/0040_02B.webp",
     alt: 'Vue erp 0040',
-    description: [   
-    ],
+    description: [],
     concepts: [
       "/assets/images/0040_Scanner Auriol/0040_02B.webp",
       "/assets/images/0040_Scanner Auriol/0040_01A.webp",
@@ -255,12 +232,11 @@ export const houses: HouseModel[] = [
       "/assets/images/0040_Scanner Auriol/0040_04.webp",
       "/assets/images/0040_Scanner Auriol/0040_05.webp",
       "/assets/images/0040_Scanner Auriol/0040_06.webp",
-      "/assets/images/0040_Scanner Auriol/0040_07.webp",    
+      "/assets/images/0040_Scanner Auriol/0040_07.webp",
     ],
   },
-
   {
-  id: '0053',
+    id: '0053',
     category: 'Tertiaires',
     date: new Date('2025') as any,
     status: 'completed',
@@ -272,7 +248,6 @@ export const houses: HouseModel[] = [
         lan: 'fr',
         content: `Bureaux EALICO à Boulbon`,
       },
-      
     ],
     concepts: [
       "/assets/images/0053_EALICO/Bureaux Boulbon-5.jpg",
